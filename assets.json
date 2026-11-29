@@ -7890,48 +7890,34 @@
       "asset": "USD1",
       "slug": "usd1",
       "chains": [
-        "eth",
-        "bsc",
-        "tron"
+        "ethereum"
       ],
       "category": "stablecoin",
-      "assessment_type": "light",
+      "assessment_type": "full",
       "date": "2026-04-10",
       "default_scores": {
-        "peg_mechanism_score": 7.0,
+        "peg_mechanism_score": 5.0,
         "backing_score": 6.5,
-        "liquidity_score": 5.5,
-        "issuer_score": 4.0,
-        "overall_score": 5.5
+        "underlying_score": 6.0,
+        "liquidity_score": 5.0,
+        "structural_score": 3.5,
+        "issuer_score": 5.0,
+        "overall_score": 5.0
       },
       "chain_scores": {
         "ethereum": {
-          "peg_mechanism_score": 7.0,
+          "peg_mechanism_score": 5.0,
           "backing_score": 6.5,
-          "liquidity_score": 5.5,
-          "issuer_score": 4.0,
-          "overall_score": 5.5
-        },
-        "bnb": {
-          "peg_mechanism_score": 7.0,
-          "backing_score": 6.5,
-          "liquidity_score": 5.5,
-          "issuer_score": 4.0,
-          "overall_score": 5.5
-        },
-        "tron": {
-          "peg_mechanism_score": 7.0,
-          "backing_score": 6.5,
-          "liquidity_score": 5.5,
-          "issuer_score": 4.0,
-          "overall_score": 5.5
+          "underlying_score": 6.0,
+          "liquidity_score": 5.0,
+          "structural_score": 3.5,
+          "issuer_score": 5.0,
+          "overall_score": 5.0
         }
       },
       "report_file": "assets/usd1.md",
-      "last_verified": "2026-04-12",
-      "peg_mechanism": "fiat-backed",
-      "issuer": "World Liberty Financial / BitGo Trust",
-      "market_cap_approx": 4400000000,
+      "last_verified": "2026-11-29",
+      "issuer": "BitGo Bank & Trust, N.A.",
       "audited_reserves": true
     },
     {
