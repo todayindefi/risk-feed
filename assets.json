@@ -3924,29 +3924,31 @@
       "asset": "Origin Ether",
       "slug": "oeth",
       "chains": [
-        "eth"
+        "ethereum"
       ],
       "category": "wrapped-token",
-      "assessment_type": "light",
+      "assessment_type": "full",
       "date": "2026-07-15",
       "default_scores": {
-        "volatility_score": 7.0,
-        "liquidity_score": 7.0,
-        "structural_score": 6.0,
-        "redemption_score": 7.5,
-        "overall_score": 7.0
+        "backing_score": 5.5,
+        "underlying_score": 6.0,
+        "liquidity_score": 5.5,
+        "structural_score": 4.5,
+        "issuer_score": 6.0,
+        "overall_score": 5.5
       },
       "chain_scores": {
         "ethereum": {
-          "volatility_score": 7.0,
-          "liquidity_score": 7.0,
-          "structural_score": 6.0,
-          "redemption_score": 7.5,
-          "overall_score": 7.0
+          "backing_score": 5.5,
+          "underlying_score": 6.0,
+          "liquidity_score": 5.5,
+          "structural_score": 4.5,
+          "issuer_score": 6.0,
+          "overall_score": 5.5
         }
       },
       "report_file": "assets/oeth.md",
-      "last_verified": "2026-07-15",
+      "last_verified": "2026-11-30",
       "underlying_assets": [
         "ETH"
       ],
@@ -7028,6 +7030,38 @@
         "ZCHF"
       ],
       "yield_bearing": true
+    },
+    {
+      "asset": "swanUSD",
+      "slug": "swanusd",
+      "chains": [
+        "ethereum"
+      ],
+      "category": "stablecoin",
+      "assessment_type": "full",
+      "date": "2026-11-30",
+      "default_scores": {
+        "peg_mechanism_score": 5.5,
+        "backing_score": 5.5,
+        "underlying_score": 5.0,
+        "liquidity_score": 4.0,
+        "structural_score": 5.0,
+        "issuer_score": 4.5,
+        "overall_score": 5.0
+      },
+      "chain_scores": {
+        "ethereum": {
+          "peg_mechanism_score": 5.5,
+          "backing_score": 5.5,
+          "underlying_score": 5.0,
+          "liquidity_score": 4.0,
+          "structural_score": 5.0,
+          "issuer_score": 4.5,
+          "overall_score": 5.0
+        }
+      },
+      "report_file": "assets/swanusd.md",
+      "last_verified": "2026-11-30"
     },
     {
       "asset": "syrupUSDC",
@@ -11127,6 +11161,8 @@
     "susdx-axis": "susdx-axis",
     "susn": "susn",
     "svzchf": "svzchf",
+    "swan usd": "swanusd",
+    "swanusd": "swanusd",
     "syrup usdc": "syrupusdc",
     "syrup usdt": "syrupusdt",
     "syrupusd": "syrupusdc",
@@ -11230,7 +11266,6 @@
     "wnausd": "wnausd",
     "wnusdc": "wnusdc",
     "wnusdt0": "wnusdt0",
-    "woeth": "oeth",
     "wrapped bitcoin": "wbtc",
     "wrapped eeth": "weeth",
     "wrapped eth": "weth",
@@ -11238,8 +11273,6 @@
     "wrapped hlp": "whlp",
     "wrapped hype": "whype",
     "wrapped liquid staked ether": "wsteth",
-    "wrapped oeth": "oeth",
-    "wrapped origin ether": "oeth",
     "wrapped savings rusd": "wsrusd",
     "wrapped srusd": "wsrusd",
     "wrapped steth": "wsteth",
