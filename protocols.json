@@ -2140,6 +2140,34 @@
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: MIP 133 vote versus live multisig execution.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
+      "protocol": "Nado",
+      "slug": "nado",
+      "chains": [
+        "ink"
+      ],
+      "category": "perp-dex",
+      "assessment_type": "full",
+      "date": "2026-11-30",
+      "default_scores": {
+        "contract_score": 4.0,
+        "economic_score": 4.5,
+        "project_score": 5.0,
+        "overall_score": 4.5
+      },
+      "chain_scores": {
+        "ink": {
+          "contract_score": 4.0,
+          "economic_score": 4.5,
+          "project_score": 5.0,
+          "overall_score": 4.5
+        }
+      },
+      "report_file": "reports/nado.md",
+      "last_verified": "2026-11-30",
+      "verification_scope": "Ink exchange, bounded November 30 authority and documentary evidence. Current wallet settlement and full loss reconciliation unverified.",
+      "score_status": "assessed_with_limits"
+    },
+    {
       "protocol": "Nest Exchange",
       "slug": "nest",
       "chains": [
@@ -3489,6 +3517,7 @@
     "morpho": "morpho",
     "morpho blue": "morpho",
     "morpho labs": "morpho",
+    "nado": "nado",
     "nest": "nest",
     "nest exchange": "nest",
     "nestexchange": "nest",
