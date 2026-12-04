@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T01:45:02Z",
+  "generated_at": "2026-12-04T01:45:03Z",
   "content_changed_at": "2026-12-01T01:45:02Z",
   "score_scale": "0-10, higher = lower risk",
   "endpoints": {
@@ -42,5 +42,5 @@
     "generated_at advances on every publish, including no-op heartbeats; use it to tell a live feed from a stopped one.",
     "content_changed_at moves only when assets.json or protocols.json actually differ; use it to tell whether the DATA is new."
   ],
-  "source_commit": "c386872409762dd18e9b138bbfd29517603a1d7e"
+  "source_commit": "790751681bca1448f6724dde2401c988d9c58742"
 }
