@@ -28,7 +28,7 @@
       "chain_scores": {},
       "report_file": "reports/aave-v3.md",
       "last_verified": "2026-11-02",
-      "last_revised": "2026-11-12",
+      "last_revised": "2026-12-06",
       "verification_scope": "November12 targeted economic/overall family rescore using pinned Core/Arbitrum native WETH deficits and separate prior Mantle observations, researched canonical context, and explicit unreconciled recoveries/financing. Contract9/Project8 retained historical; no complete current authority/audit/build or all-reserve solvency verification. Legacy last_verified retained with prior documentary-only scope.",
       "score_status": "provisional_targeted_economic_refresh",
       "profile_project": "aave",
@@ -405,7 +405,8 @@
         }
       },
       "report_file": "reports/beefy.md",
-      "last_verified": "2026-03-15"
+      "last_verified": "2026-03-15",
+      "last_revised": "2026-12-06"
     },
     {
       "protocol": "Blackhaven",
@@ -1090,6 +1091,7 @@
       "report_file": "reports/etherfi.md",
       "tvl_gross": 3500000000,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-06",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Blast withdrawal notice and deployment coverage limitation.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -1120,6 +1122,7 @@
       "tvl_net": 521000000,
       "tvl_borrowed": 230000000,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-06",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Current EUL fee utility; leadership already correct.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -1209,7 +1212,7 @@
       },
       "report_file": "reports/fluid.md",
       "last_verified": "2026-11-07",
-      "last_revised": "2026-11-07",
+      "last_revised": "2026-12-06",
       "verification_scope": "Completed bounded November 7 assessment: Ethereum/Plasma selected core, fGHO, exact collateral-oracle paths and Plasma vault30, using November 6 native pins and November 7 documentary review. Other deployments/products have documentary inventory only. Not a whole-protocol audit, all-chain authority clearance or current issuer solvency certification. Each source clock remains binding.",
       "score_status": "authored_bounded_current_review",
       "profile_project": "fluid",
@@ -1578,7 +1581,8 @@
         }
       },
       "report_file": "reports/ipor.md",
-      "last_verified": "2026-07-04"
+      "last_verified": "2026-07-04",
+      "last_revised": "2026-12-06"
     },
     {
       "protocol": "Kamino Lend",
@@ -1845,7 +1849,7 @@
       "report_file": "reports/lighter.md",
       "tvl_gross": 788198133,
       "last_verified": "2026-11-03",
-      "last_revised": "2026-11-25",
+      "last_revised": "2026-12-06",
       "verification_scope": "November 3 primary documentation, provider TVL and bounded Ethereum bridge proxy reads at block 26334223. Full bridge/governor/validator/escape authority, audit findings and deployed-code binding, current LLP strategy risk and executable withdrawal remain unverified.",
       "score_status": "provisional_bounded_evidence",
       "profile_project": "lighter",
@@ -2009,6 +2013,7 @@
       "tvl_net": 19060000,
       "tvl_borrowed": 0,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-06",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Leadership attribution and proposal/execution boundary.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2137,6 +2142,7 @@
       "tvl_gross": 6900000000,
       "tvl_net": 6900000000,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-06",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: MIP 133 vote versus live multisig execution.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2379,7 +2385,8 @@
       "tvl_gross": 2500000000,
       "tvl_net": 2500000000,
       "tvl_borrowed": 0,
-      "last_verified": "2026-05-14"
+      "last_verified": "2026-05-14",
+      "last_revised": "2026-12-06"
     },
     {
       "protocol": "Prodigy.fi",
@@ -2649,7 +2656,7 @@
       },
       "report_file": "reports/royco.md",
       "last_verified": "2026-08-14",
-      "last_revised": "2026-11-05",
+      "last_revised": "2026-12-06",
       "verification_scope": "November 3 documentary refresh plus reviewed November 5 DeFiAnalyst follow-up: dated docs notice, footer-linked terms and individual audit scopes. Current balances, tranche coverage, effective live controls, audit/deployment mapping and completed withdrawals remain pending. Full chain verification remains August 14; scores retained provisionally.",
       "score_status": "provisional_pending_current_deployment_and_wind_down_review"
     },
@@ -2766,6 +2773,7 @@
       "report_file": "reports/stake-dao.md",
       "tvl_gross": 166000000,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-06",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: veSDT sunset, direct bounty and October governance outcomes.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2936,7 +2944,8 @@
       "tvl_gross": 31797021,
       "tvl_net": 31797021,
       "tvl_borrowed": null,
-      "last_verified": "2026-05-13"
+      "last_verified": "2026-05-13",
+      "last_revised": "2026-12-06"
     },
     {
       "protocol": "Supernova",
