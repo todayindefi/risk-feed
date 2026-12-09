@@ -3563,7 +3563,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/mstr.md",
-      "last_revised": "2026-11-26",
+      "last_revised": "2026-12-08",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -3577,7 +3577,7 @@
       "score_sensitive_findings": [
         {
           "finding": "Funding durability and complete current preferred/debt burden",
-          "current_treatment": "Positive two-filing cash growth credited; market dependence remains, no precise service/runway certification",
+          "current_treatment": "General cash fell roughly 26 percent on the November 29 balance; market dependence remains, no precise service/runway certification",
           "reassess_when": "Sustainable funding and authoritative current liabilities/outstanding evidence materially change service assessment"
         },
         {
@@ -5858,7 +5858,7 @@
         }
       },
       "report_file": "assets/srusdat.md",
-      "last_revised": "2026-11-24",
+      "last_revised": "2026-12-08",
       "score_status": "historical",
       "score_scope": "Existing Ethereum grade retained without full reassessment; Monad143 srUSDat linkage reviewed but unscored",
       "unassessed_chains": [
@@ -6071,7 +6071,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/strc.md",
-      "last_revised": "2026-11-26",
+      "last_revised": "2026-12-08",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -6085,7 +6085,7 @@
       "score_sensitive_findings": [
         {
           "finding": "Funding durability and complete current preferred/debt burden",
-          "current_treatment": "Positive two-filing cash growth credited; market dependence remains, no precise service/runway certification",
+          "current_treatment": "General cash fell roughly 26 percent on the November 29 balance; market dependence remains, no precise service/runway certification",
           "reassess_when": "Sustainable funding and authoritative current liabilities/outstanding evidence materially change service assessment"
         },
         {

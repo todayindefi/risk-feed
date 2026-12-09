@@ -28,7 +28,7 @@
       "chain_scores": {},
       "report_file": "reports/aave-v3.md",
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-09",
       "verification_scope": "November12 targeted economic/overall family rescore using pinned Core/Arbitrum native WETH deficits and separate prior Mantle observations, researched canonical context, and explicit unreconciled recoveries/financing. Contract9/Project8 retained historical; no complete current authority/audit/build or all-reserve solvency verification. Legacy last_verified retained with prior documentary-only scope.",
       "score_status": "provisional_targeted_economic_refresh",
       "profile_project": "aave",
@@ -1122,7 +1122,7 @@
       "tvl_net": 521000000,
       "tvl_borrowed": 230000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-09",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Current EUL fee utility; leadership already correct.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2142,7 +2142,7 @@
       "tvl_gross": 6900000000,
       "tvl_net": 6900000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-09",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: MIP 133 vote versus live multisig execution.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2386,7 +2386,7 @@
       "tvl_net": 2500000000,
       "tvl_borrowed": 0,
       "last_verified": "2026-05-14",
-      "last_revised": "2026-12-06"
+      "last_revised": "2026-12-09"
     },
     {
       "protocol": "Prodigy.fi",
@@ -2773,7 +2773,7 @@
       "report_file": "reports/stake-dao.md",
       "tvl_gross": 166000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-09",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: veSDT sunset, direct bounty and October governance outcomes.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
