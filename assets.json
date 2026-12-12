@@ -7183,7 +7183,7 @@
         }
       },
       "report_file": "assets/syrupusdc.md",
-      "last_revised": "2026-11-23",
+      "last_revised": "2026-12-10",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "score_scope": "Default scores cover Ethereum; named deployment grades and dates are in chain_overrides and chain_assessments. Unlisted remote grades remain null.",
@@ -7197,7 +7197,7 @@
         "arc"
       ],
       "evidence_version": "sha256:c86253f8e5339cbebdc8747f960c181b40579240cd8abee00a588c3afde08944",
-      "assessment_version": "syrup-pair-transparency-correction-2026-11-16-v3",
+      "assessment_version": "syrup-pair-held-refresh-2026-12-10-v1",
       "current_assessment_status": "Ethereum baseline and named remote overlays complete within their stated scopes; other declared remote chains unassessed.",
       "assessment_status": "complete",
       "axis_assessment_status": {
@@ -7376,7 +7376,7 @@
         }
       },
       "report_file": "assets/syrupusdt.md",
-      "last_revised": "2026-11-23",
+      "last_revised": "2026-12-10",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "score_scope": "Default scores cover Ethereum; named deployment grades and dates are in chain_overrides and chain_assessments. Unlisted remote grades remain null.",
@@ -7385,7 +7385,7 @@
         "ink"
       ],
       "evidence_version": "sha256:c86253f8e5339cbebdc8747f960c181b40579240cd8abee00a588c3afde08944",
-      "assessment_version": "syrup-pair-transparency-correction-2026-11-16-v3",
+      "assessment_version": "syrup-pair-held-refresh-2026-12-10-v1",
       "current_assessment_status": "Ethereum baseline and named remote overlays complete within their stated scopes; other declared remote chains unassessed.",
       "assessment_status": "complete",
       "axis_assessment_status": {
