@@ -28,7 +28,7 @@
       "chain_scores": {},
       "report_file": "reports/aave-v3.md",
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-09",
+      "last_revised": "2026-12-16",
       "verification_scope": "November12 targeted economic/overall family rescore using pinned Core/Arbitrum native WETH deficits and separate prior Mantle observations, researched canonical context, and explicit unreconciled recoveries/financing. Contract9/Project8 retained historical; no complete current authority/audit/build or all-reserve solvency verification. Legacy last_verified retained with prior documentary-only scope.",
       "score_status": "provisional_targeted_economic_refresh",
       "profile_project": "aave",
@@ -405,8 +405,13 @@
         }
       },
       "report_file": "reports/beefy.md",
+      "tvl_gross": 98303110,
       "last_verified": "2026-03-15",
-      "last_revised": "2026-12-06"
+      "last_revised": "2026-12-16",
+      "verification_scope": "November 3 profile-first documentary, product-identity and provider-business refresh. Prior whole-review date 2026-03-15 retained. Current complete code/audit binding, authority/roles/delays, funded allocations, live market controls and executable exits not fully reverified.",
+      "score_status": "retained_provisionally_pending_current_deployment_review",
+      "profile_project": "beefy",
+      "profile_source": "DeFiAnalyst/data/projects/beefy.yaml"
     },
     {
       "protocol": "Blackhaven",
@@ -1091,7 +1096,7 @@
       "report_file": "reports/etherfi.md",
       "tvl_gross": 3500000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-16",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Blast withdrawal notice and deployment coverage limitation.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -1122,8 +1127,11 @@
       "tvl_net": 521000000,
       "tvl_borrowed": 230000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-09",
-      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Current EUL fee utility; leadership already correct.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
+      "last_revised": "2026-12-16",
+      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Current EUL fee utility; leadership already correct.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding. November 3 profile-first held-deployment scope review; official pointers captured, no new complete authority/market check or grade.",
+      "profile_project": "euler",
+      "profile_source": "DeFiAnalyst/data/projects/euler.yaml",
+      "deployment_review_status": "Held remote deployment pointers/context reviewed November 3; live control/credit coverage remains incomplete. Do not inherit verified chain grades."
     },
     {
       "protocol": "Fables",
@@ -1212,7 +1220,7 @@
       },
       "report_file": "reports/fluid.md",
       "last_verified": "2026-11-07",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-16",
       "verification_scope": "Completed bounded November 7 assessment: Ethereum/Plasma selected core, fGHO, exact collateral-oracle paths and Plasma vault30, using November 6 native pins and November 7 documentary review. Other deployments/products have documentary inventory only. Not a whole-protocol audit, all-chain authority clearance or current issuer solvency certification. Each source clock remains binding.",
       "score_status": "authored_bounded_current_review",
       "profile_project": "fluid",
@@ -1344,6 +1352,33 @@
       },
       "report_file": "reports/gearbox.md",
       "last_verified": "2026-04-26"
+    },
+    {
+      "protocol": "GMX EVM V2",
+      "slug": "gmx-v2",
+      "chains": [],
+      "category": "perpetuals",
+      "assessment_type": "scoped",
+      "date": "2026-11-23",
+      "default_scores": {
+        "contract_score": 6.0,
+        "economic_score": 6.0,
+        "project_score": 6.5,
+        "overall_score": 6.0
+      },
+      "chain_scores": {},
+      "report_file": "reports/gmx-v2.md",
+      "last_verified": "2026-11-23",
+      "last_revised": "2026-12-16",
+      "verification_scope": "EVM V2 shared GM/GLV architecture, selected Arbitrum control/source paths and two financial reference markets. No chainwide/allmarket/asset or route-default migration assurance.",
+      "score_status": "assessed_scoped",
+      "profile_project": "gmx",
+      "profile_component": "gmx-v2-system",
+      "assessment_version": "gmx-evm-v2-arbitrum-parent-2026-11-23-v1",
+      "selected_evidence_version": "gmx-evm-v2-parent-three-owner-selected-2026-11-23-v1",
+      "score_assessed": "2026-11-23",
+      "assessed_chains": [],
+      "report_role": "protocol"
     },
     {
       "protocol": "Grove",
@@ -1581,8 +1616,13 @@
         }
       },
       "report_file": "reports/ipor.md",
+      "tvl_gross": 80946977,
       "last_verified": "2026-07-04",
-      "last_revised": "2026-12-06"
+      "last_revised": "2026-12-16",
+      "verification_scope": "November 3 profile-first documentary, product-identity and provider-business refresh. Prior whole-review date 2026-07-04 retained. Current complete code/audit binding, authority/roles/delays, funded allocations, live market controls and executable exits not fully reverified.",
+      "score_status": "retained_provisionally_pending_current_deployment_review",
+      "profile_project": "ipor",
+      "profile_source": "DeFiAnalyst/data/projects/ipor.yaml"
     },
     {
       "protocol": "Kamino Lend",
@@ -1849,7 +1889,7 @@
       "report_file": "reports/lighter.md",
       "tvl_gross": 788198133,
       "last_verified": "2026-11-03",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-16",
       "verification_scope": "November 3 primary documentation, provider TVL and bounded Ethereum bridge proxy reads at block 26334223. Full bridge/governor/validator/escape authority, audit findings and deployed-code binding, current LLP strategy risk and executable withdrawal remain unverified.",
       "score_status": "provisional_bounded_evidence",
       "profile_project": "lighter",
@@ -2013,7 +2053,7 @@
       "tvl_net": 19060000,
       "tvl_borrowed": 0,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-06",
+      "last_revised": "2026-12-16",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Leadership attribution and proposal/execution boundary.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2142,8 +2182,11 @@
       "tvl_gross": 6900000000,
       "tvl_net": 6900000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-09",
-      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: MIP 133 vote versus live multisig execution.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
+      "last_revised": "2026-12-16",
+      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: MIP 133 vote versus live multisig execution.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding. November 3 profile-first held-deployment scope review; official pointers captured, no new complete authority/market check or grade.",
+      "profile_project": "morpho",
+      "profile_source": "DeFiAnalyst/data/projects/morpho.yaml",
+      "deployment_review_status": "Held remote deployment pointers/context reviewed November 3; live control/credit coverage remains incomplete. Do not inherit verified chain grades."
     },
     {
       "protocol": "Nado",
@@ -2382,11 +2425,13 @@
         }
       },
       "report_file": "reports/pendle-v2.md",
-      "tvl_gross": 2500000000,
-      "tvl_net": 2500000000,
-      "tvl_borrowed": 0,
+      "tvl_gross": 1028526710,
       "last_verified": "2026-05-14",
-      "last_revised": "2026-12-09"
+      "last_revised": "2026-12-16",
+      "verification_scope": "November 3 profile-first documentary, product-identity and provider-business refresh. Prior whole-review date 2026-05-14 retained. Current complete code/audit binding, authority/roles/delays, funded allocations, live market controls and executable exits not fully reverified.",
+      "score_status": "retained_provisionally_pending_current_deployment_review",
+      "profile_project": "pendle",
+      "profile_source": "DeFiAnalyst/data/projects/pendle.yaml"
     },
     {
       "protocol": "Prodigy.fi",
@@ -2586,69 +2631,20 @@
       "protocol": "Royco",
       "slug": "royco",
       "chains": [
-        "eth",
-        "avalanche",
-        "base",
-        "arbitrum",
-        "berachain",
-        "sonic",
-        "plume",
-        "corn"
+        "ethereum"
       ],
       "category": "structured-product",
-      "assessment_type": "full",
-      "date": "2026-08-14",
+      "assessment_type": "light",
+      "date": "2026-11-05",
       "default_scores": {
-        "contract_score": 5.0,
+        "contract_score": 4.5,
         "economic_score": 3.5,
         "project_score": 3.5,
         "overall_score": 4.0
       },
       "chain_scores": {
-        "eth": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "avalanche": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "base": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "arbitrum": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "berachain": {
-          "contract_score": 5.0,
-          "economic_score": 3.0,
-          "project_score": 3.5,
-          "overall_score": 3.5
-        },
-        "sonic": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "plume": {
-          "contract_score": 5.0,
-          "economic_score": 3.5,
-          "project_score": 3.5,
-          "overall_score": 4.0
-        },
-        "corn": {
-          "contract_score": 5.0,
+        "ethereum": {
+          "contract_score": 4.5,
           "economic_score": 3.5,
           "project_score": 3.5,
           "overall_score": 4.0
@@ -2656,9 +2652,23 @@
       },
       "report_file": "reports/royco.md",
       "last_verified": "2026-08-14",
-      "last_revised": "2026-12-06",
-      "verification_scope": "November 3 documentary refresh plus reviewed November 5 DeFiAnalyst follow-up: dated docs notice, footer-linked terms and individual audit scopes. Current balances, tranche coverage, effective live controls, audit/deployment mapping and completed withdrawals remain pending. Full chain verification remains August 14; scores retained provisionally.",
-      "score_status": "provisional_pending_current_deployment_and_wind_down_review"
+      "last_revised": "2026-12-16",
+      "verification_scope": "November5 bounded Ethereum assessment: two funded Day markets and two managed wind-down vaults, with separate exact apyUSD marketv2 Security context. Original full-review date August14 retained; current financial/Security pins separate. Not an all-chain/full-audit or executed-exit clearance.",
+      "score_status": "provisional_scoped_current_review",
+      "profile_project": "royco",
+      "profile_source": "DeFiAnalyst/data/projects/royco.yaml",
+      "deployment_review_status": "Scoped funded identities and source/runtime matches accepted; adapter sources, council modules, Makina authority, migration target and complete audit equivalence remain incomplete",
+      "assessment_version": "sha256:24514de6711dd79e5e82dc13d0860615659e32fe4eca798b080701ccc616587d",
+      "score_assessed": "2026-11-05",
+      "unassessed_chains": [
+        "avalanche",
+        "base",
+        "arbitrum",
+        "berachain",
+        "sonic",
+        "plume",
+        "corn"
+      ]
     },
     {
       "protocol": "Saturn Labs",
@@ -2773,7 +2783,7 @@
       "report_file": "reports/stake-dao.md",
       "tvl_gross": 166000000,
       "last_verified": "2026-11-02",
-      "last_revised": "2026-12-09",
+      "last_revised": "2026-12-15",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: veSDT sunset, direct bounty and October governance outcomes.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2941,11 +2951,13 @@
         }
       },
       "report_file": "reports/superform.md",
-      "tvl_gross": 31797021,
-      "tvl_net": 31797021,
-      "tvl_borrowed": null,
+      "tvl_gross": 12736376,
       "last_verified": "2026-05-13",
-      "last_revised": "2026-12-06"
+      "last_revised": "2026-12-16",
+      "verification_scope": "November 3 profile-first documentary, product-identity and provider-business refresh. Prior whole-review date 2026-05-13 retained. Current complete code/audit binding, authority/roles/delays, funded allocations, live market controls and executable exits not fully reverified.",
+      "score_status": "retained_provisionally_pending_current_deployment_review",
+      "profile_project": "superform",
+      "profile_source": "DeFiAnalyst/data/projects/superform.yaml"
     },
     {
       "protocol": "Supernova",
@@ -3329,6 +3341,38 @@
       },
       "report_file": "reports/yuzu-money.md",
       "last_verified": "2026-08-21"
+    },
+    {
+      "protocol": "Zama",
+      "slug": "zama",
+      "chains": [
+        "ethereum"
+      ],
+      "category": "confidential-computing",
+      "assessment_type": "full",
+      "date": "2026-11-03",
+      "default_scores": {
+        "contract_score": 5.0,
+        "economic_score": 4.5,
+        "project_score": 5.5,
+        "overall_score": 5.0
+      },
+      "chain_scores": {
+        "ethereum": {
+          "contract_score": 5.0,
+          "economic_score": 4.5,
+          "project_score": 5.5,
+          "overall_score": 5.0
+        }
+      },
+      "report_file": "reports/zama.md",
+      "tvl_gross": 122485824,
+      "last_verified": "2026-11-03",
+      "last_revised": "2026-12-16",
+      "verification_scope": "Ethereum confidential-vault scope: November 3 primary governance/batching documents and bounded wrapper/batcher/registry reads at block 26334223. Not a complete cryptographic, operator, proxy, underlying allocation or financial assurance review; private balances not decrypted.",
+      "score_status": "provisional_bounded_evidence",
+      "profile_project": "zama",
+      "profile_source": "DeFiAnalyst/data/projects/zama.yaml"
     }
   ],
   "alias_map": {
@@ -3446,6 +3490,9 @@
     "gains network": "gtrade",
     "gearbox": "gearbox",
     "gearbox protocol": "gearbox",
+    "gmx evm v2": "gmx-v2",
+    "gmx v2": "gmx-v2",
+    "gmx-v2": "gmx-v2",
     "gns": "gtrade",
     "grove": "grove",
     "grove labs": "grove",
@@ -3692,6 +3739,9 @@
     "yuzu money": "yuzu-money",
     "yuzu-money": "yuzu-money",
     "yuzumoney": "yuzu-money",
+    "zama": "zama",
+    "zama fhevm": "zama",
+    "zama protocol": "zama",
     "zklighter": "lighter"
   }
 }
