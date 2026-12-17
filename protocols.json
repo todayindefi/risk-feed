@@ -2434,47 +2434,48 @@
       "profile_source": "DeFiAnalyst/data/projects/pendle.yaml"
     },
     {
-      "protocol": "Prodigy.fi",
+      "protocol": "Prodigy.Fi",
       "slug": "prodigy-fi",
       "chains": [
+        "ethereum",
         "base",
-        "berachain",
-        "ethereum"
+        "hyperevm"
       ],
       "category": "structured-products",
       "assessment_type": "full",
       "date": "2026-03-18",
       "default_scores": {
         "contract_score": 3.5,
-        "economic_score": 7.0,
+        "economic_score": 4.0,
         "project_score": 3.5,
-        "overall_score": 4.5
+        "overall_score": 3.5
       },
       "chain_scores": {
-        "base": {
-          "contract_score": 3.5,
-          "economic_score": 7.0,
-          "project_score": 3.5,
-          "overall_score": 4.5
-        },
-        "berachain": {
-          "contract_score": 3.5,
-          "economic_score": 7.0,
-          "project_score": 3.5,
-          "overall_score": 4.5
-        },
         "ethereum": {
           "contract_score": 3.5,
-          "economic_score": 7.0,
+          "economic_score": 4.0,
           "project_score": 3.5,
-          "overall_score": 4.5
+          "overall_score": 3.5
+        },
+        "base": {
+          "contract_score": 3.5,
+          "economic_score": 4.0,
+          "project_score": 3.5,
+          "overall_score": 3.5
         }
       },
       "report_file": "reports/prodigy-fi.md",
-      "tvl_gross": null,
-      "tvl_net": null,
-      "tvl_borrowed": null,
-      "last_verified": "2026-04-03"
+      "last_verified": "2026-04-03",
+      "last_revised": "2026-11-30",
+      "verification_scope": "November 30 targeted Ethereum and Base offer and shared USDC balance refresh. November 25 controls retain their clocks. Funded settlement and complete authority remain open.",
+      "score_status": "provisional_bounded_evidence",
+      "profile_project": "prodigy-fi",
+      "profile_component": "prodigy-v2-system",
+      "assessment_version": "prodigy-v2-protocol-2026-11-30-v3",
+      "assessed_chains": [
+        "ethereum",
+        "base"
+      ]
     },
     {
       "protocol": "Reserve Index Protocol",

@@ -1684,7 +1684,7 @@
         }
       },
       "report_file": "assets/ethplus.md",
-      "last_revised": "2026-11-25",
+      "last_revised": "2026-12-16",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "evidence_version": "ethplus-beefy-bm-bounded-2026-11-16-v2",
@@ -2593,7 +2593,7 @@
         }
       },
       "report_file": "assets/fxsave.md",
-      "last_revised": "2026-11-24",
+      "last_revised": "2026-12-16",
       "score_assessed": "2026-11-24",
       "score_status": "assessed",
       "score_scope": "Exact Ethereum six-axis assessment; separately clocked native accounting, exit quotes, controls and documentary sources.",
@@ -3563,7 +3563,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/mstr.md",
-      "last_revised": "2026-12-08",
+      "last_revised": "2026-12-16",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -5858,7 +5858,7 @@
         }
       },
       "report_file": "assets/srusdat.md",
-      "last_revised": "2026-12-08",
+      "last_revised": "2026-12-16",
       "score_status": "historical",
       "score_scope": "Existing Ethereum grade retained without full reassessment; Monad143 srUSDat linkage reviewed but unscored",
       "unassessed_chains": [
@@ -5879,6 +5879,41 @@
         "usdat"
       ],
       "yield_bearing": true
+    },
+    {
+      "asset": "sSwanUSD",
+      "slug": "sswanusd",
+      "chains": [
+        "ethereum"
+      ],
+      "category": "stablecoin",
+      "assessment_type": "full",
+      "date": "2026-11-30",
+      "default_scores": {
+        "peg_mechanism_score": 5.0,
+        "backing_score": 5.5,
+        "underlying_score": 4.5,
+        "liquidity_score": 3.5,
+        "structural_score": 5.0,
+        "issuer_score": 4.5,
+        "overall_score": 4.5
+      },
+      "chain_scores": {
+        "ethereum": {
+          "peg_mechanism_score": 5.0,
+          "backing_score": 5.5,
+          "underlying_score": 4.5,
+          "liquidity_score": 3.5,
+          "structural_score": 5.0,
+          "issuer_score": 4.5,
+          "overall_score": 4.5
+        }
+      },
+      "report_file": "assets/sswanusd.md",
+      "last_verified": "2026-11-30",
+      "underlying_assets": [
+        "swanUSD"
+      ]
     },
     {
       "asset": "Stake DAO frxUSD v2",
@@ -5949,6 +5984,12 @@
         }
       },
       "report_file": "assets/stcusd.md",
+      "last_revised": "2026-12-16",
+      "score_status": "provisional",
+      "unassessed_chains": [
+        "megaeth"
+      ],
+      "assessment_status": "in_progress",
       "last_verified": "2026-08-24",
       "underlying_assets": [
         "cUSD"
@@ -6071,7 +6112,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/strc.md",
-      "last_revised": "2026-12-08",
+      "last_revised": "2026-12-16",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -6098,6 +6139,70 @@
       "issuer": "Strategy Inc.",
       "underlying_assets": [
         "mstr"
+      ],
+      "yield_bearing": true
+    },
+    {
+      "asset": "STRCon",
+      "slug": "strcon",
+      "chains": [
+        "ethereum",
+        "bnb",
+        "solana"
+      ],
+      "category": "tokenized-preferred",
+      "assessment_type": "light",
+      "date": "2026-12-16",
+      "default_scores": {
+        "volatility_score": 4.5,
+        "backing_score": 3.0,
+        "underlying_score": 3.0,
+        "liquidity_score": 3.0,
+        "structural_score": 3.5,
+        "issuer_score": 5.0,
+        "overall_score": 3.0
+      },
+      "chain_scores": {
+        "ethereum": {
+          "volatility_score": 4.5,
+          "backing_score": 3.0,
+          "underlying_score": 3.0,
+          "liquidity_score": 3.0,
+          "structural_score": 3.5,
+          "issuer_score": 5.0,
+          "overall_score": 3.0
+        },
+        "bnb": {
+          "volatility_score": null,
+          "backing_score": null,
+          "underlying_score": null,
+          "liquidity_score": null,
+          "structural_score": null,
+          "issuer_score": null,
+          "overall_score": null
+        },
+        "solana": {
+          "volatility_score": null,
+          "backing_score": null,
+          "underlying_score": null,
+          "liquidity_score": null,
+          "structural_score": null,
+          "issuer_score": null,
+          "overall_score": null
+        }
+      },
+      "report_file": "assets/strcon.md",
+      "last_revised": "2026-12-16",
+      "score_assessed": "2026-12-16",
+      "score_status": "provisional",
+      "score_scope": "Six-axis Ethereum initial judgment on dated selected evidence; no new financial or comprehensive control verification",
+      "evidence_version": "strcon-selected-2026-12-16-v1",
+      "evidence_manifest_sha256": "27960613306052b94be400d4deb4442e65b4c122163a7091215c6113cb69e601",
+      "assessment_version": "strcon-ethereum-six-axis-2026-12-16-v1",
+      "last_verified": "2026-12-16",
+      "issuer": "Ondo Global Markets (BVI) Limited",
+      "underlying_assets": [
+        "strc"
       ],
       "yield_bearing": true
     },
@@ -6574,7 +6679,7 @@
         }
       },
       "report_file": "assets/susde.md",
-      "last_revised": "2026-11-23",
+      "last_revised": "2026-12-16",
       "score_assessed": "2026-11-17",
       "score_status": "assessed",
       "score_scope": "Default six-axis grade covers exact Ethereum token. Named assessed deployments retain independent versions; other declared representations are ungraded pending exact deployment review.",
@@ -7183,7 +7288,7 @@
         }
       },
       "report_file": "assets/syrupusdc.md",
-      "last_revised": "2026-12-10",
+      "last_revised": "2026-12-16",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "score_scope": "Default scores cover Ethereum; named deployment grades and dates are in chain_overrides and chain_assessments. Unlisted remote grades remain null.",
@@ -8574,7 +8679,7 @@
         }
       },
       "report_file": "assets/usde.md",
-      "last_revised": "2026-11-23",
+      "last_revised": "2026-12-16",
       "score_assessed": "2026-11-17",
       "score_status": "assessed",
       "score_scope": "Default six-axis grade covers exact Ethereum token. Named assessed deployments retain independent versions; other declared representations are ungraded pending exact deployment review.",
@@ -10988,6 +11093,7 @@
     "onchain yield coin": "onyc",
     "ondo qqq": "qqqon",
     "ondo spy": "spyon",
+    "ondo strcon": "strcon",
     "ondo tsla": "tslaon",
     "ondo us dollar yield": "usdy",
     "ondo usd yield": "usdy",
@@ -11097,6 +11203,7 @@
     "spyon": "spyon",
     "srusd": "srusd",
     "srusdat": "srusdat",
+    "sswanusd": "sswanusd",
     "stader ethx": "ethx",
     "stader labs ethx": "ethx",
     "stake dao frxusd v2": "stakedao-frxusd-v2",
@@ -11109,6 +11216,7 @@
     "staked frxusd": "sfrxusd",
     "staked iusd": "siusd",
     "staked sherpa usd": "shusd",
+    "staked swanusd": "sswanusd",
     "staked thusd": "thusd",
     "staked usd.ai": "susdai",
     "staked usdai": "susdai",
@@ -11141,6 +11249,7 @@
     "strategy variable rate preferred": "strc",
     "strc": "strc",
     "strc.x": "strcx",
+    "strcon": "strcon",
     "strcx": "strcx",
     "stretch": "strc",
     "stusds": "stusds",
