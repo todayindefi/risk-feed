@@ -1236,26 +1236,25 @@
       ],
       "category": "stablecoin-cdp",
       "assessment_type": "full",
-      "date": "2026-05-14",
+      "date": "2026-10-26",
       "default_scores": {
         "contract_score": 5.5,
-        "economic_score": 6.0,
-        "project_score": 6.0,
-        "overall_score": 5.5
+        "economic_score": 4.5,
+        "project_score": 5.5,
+        "overall_score": 5.0
       },
       "chain_scores": {
         "eth": {
           "contract_score": 5.5,
-          "economic_score": 6.0,
-          "project_score": 6.0,
-          "overall_score": 5.5
+          "economic_score": 4.5,
+          "project_score": 5.5,
+          "overall_score": 5.0
         }
       },
       "report_file": "reports/fx-protocol.md",
-      "tvl_gross": 89300000,
-      "tvl_net": 89300000,
-      "last_verified": "2026-11-02",
-      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Interface legal disclaimer versus measured technical authority.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
+      "tvl_gross": 122516293,
+      "last_verified": "2026-12-20",
+      "verification_scope": "December 20 event attribution through December 15. Targeted Ethereum six-axis review. December 19 long pools, fxSP and fxSAVE. November 27 controls. October 26 full review, TVL and legacy scores retained."
     },
     {
       "protocol": "Gearbox",
