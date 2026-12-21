@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T01:45:02Z",
-  "content_changed_at": "2026-12-20T01:45:02Z",
+  "generated_at": "2026-12-21T01:45:03Z",
+  "content_changed_at": "2026-12-21T01:45:03Z",
   "score_scale": "0-10, higher = lower risk",
   "endpoints": {
     "assets": "https://todayindefi.github.io/risk-feed/assets.json",
@@ -23,7 +23,7 @@
     }
   },
   "protocols": {
-    "count": 77,
+    "count": 80,
     "record_shape": "array under key 'protocols'; alias_map resolves names \u2192 slug",
     "score_fields": {
       "contract_score": "Smart-contract security",
@@ -42,5 +42,5 @@
     "generated_at advances on every publish, including no-op heartbeats; use it to tell a live feed from a stopped one.",
     "content_changed_at moves only when assets.json or protocols.json actually differ; use it to tell whether the DATA is new."
   ],
-  "source_commit": "f34453b35ef0a8b3b7b642f2fe0a75edb0ca25f3"
+  "source_commit": "e7574637a42abf139697c6f61c22471517dc518f"
 }

@@ -443,6 +443,39 @@
       "last_verified": "2026-05-06"
     },
     {
+      "protocol": "Cap Protocol",
+      "slug": "cap",
+      "chains": [
+        "eth"
+      ],
+      "category": "credit-protocol",
+      "assessment_type": "scoped",
+      "date": "2026-12-20",
+      "default_scores": {},
+      "chain_scores": {
+        "eth": {}
+      },
+      "report_file": "reports/cap.md",
+      "last_verified": "2026-12-20",
+      "verification_scope": "Ethereum V1 reserve depositor and incremental staking exposure. No PT, bridge or announced V2 deployment grade.",
+      "score_status": "assessed",
+      "profile_project": "cap",
+      "profile_component": "cusd",
+      "profile_source": "DeFiAnalyst/data/projects/cap.yaml",
+      "deployment_review_status": "partial",
+      "assessment_version": "cap-eth-20261220-v4",
+      "selected_evidence_version": "re-cap-rescan-2026-12-20-v1",
+      "score_assessed": "2026-12-20",
+      "assessed_chains": [
+        "eth"
+      ],
+      "report_role": "protocol",
+      "related_assets": [
+        "cusd",
+        "stcusd"
+      ]
+    },
+    {
       "protocol": "Convex Finance",
       "slug": "convex",
       "chains": [
@@ -1032,6 +1065,7 @@
       },
       "report_file": "reports/ethena.md",
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-20",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Equity basis-trade extension beyond crypto-only backing.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -1254,7 +1288,23 @@
       "report_file": "reports/fx-protocol.md",
       "tvl_gross": 122516293,
       "last_verified": "2026-12-20",
-      "verification_scope": "December 20 event attribution through December 15. Targeted Ethereum six-axis review. December 19 long pools, fxSP and fxSAVE. November 27 controls. October 26 full review, TVL and legacy scores retained."
+      "verification_scope": "December 20 Ethereum v2 fxUSD and fxSAVE six-axis holder review. November 27 authorities. Event window ends December 15. October 26 TVL and legacy fields retained.",
+      "score_status": "provisional",
+      "profile_project": "fx-protocol",
+      "profile_source": "DeFiAnalyst/data/projects/fx-protocol.yaml",
+      "deployment_review_status": "partial",
+      "assessment_version": "fx-eth-20261220-v1",
+      "selected_evidence_version": "fx-rescan-2026-12-20-v1",
+      "score_assessed": "2026-12-20",
+      "assessed_chains": [
+        "eth"
+      ],
+      "report_role": "protocol",
+      "related_assets": [
+        "fxusd",
+        "fxsp",
+        "fxsave"
+      ]
     },
     {
       "protocol": "Gearbox",
@@ -1980,6 +2030,7 @@
       "tvl_net": 700000000,
       "tvl_borrowed": null,
       "last_verified": "2026-11-02",
+      "last_revised": "2026-12-20",
       "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Product-specific issuer and mandate distinctions.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
@@ -2373,6 +2424,40 @@
       "last_verified": "2026-07-05"
     },
     {
+      "protocol": "Ondo Finance",
+      "slug": "ondo-finance",
+      "chains": [
+        "eth"
+      ],
+      "category": "tokenized-securities",
+      "assessment_type": "scoped",
+      "date": "2026-12-20",
+      "default_scores": {},
+      "chain_scores": {
+        "eth": {}
+      },
+      "report_file": "reports/ondo-finance.md",
+      "last_verified": "2026-12-20",
+      "verification_scope": "Shared platform controls as experienced by an Ethereum USDY holder without verified direct access. Product map only for other instruments.",
+      "score_status": "provisional",
+      "profile_project": "ondo-finance",
+      "profile_component": "usdy",
+      "profile_source": "DeFiAnalyst/data/projects/ondo-finance.yaml",
+      "deployment_review_status": "partial",
+      "assessment_version": "ondo-eth-20261220-v1",
+      "selected_evidence_version": "usdy-20261220-v1",
+      "score_assessed": "2026-12-20",
+      "assessed_chains": [
+        "eth"
+      ],
+      "report_role": "protocol",
+      "related_assets": [
+        "usdy",
+        "rusdy",
+        "strcon"
+      ]
+    },
+    {
       "protocol": "Pendle V2",
       "slug": "pendle-v2",
       "chains": [
@@ -2474,6 +2559,39 @@
       "assessed_chains": [
         "ethereum",
         "base"
+      ]
+    },
+    {
+      "protocol": "Re Protocol",
+      "slug": "re",
+      "chains": [
+        "eth"
+      ],
+      "category": "rwa-reinsurance",
+      "assessment_type": "scoped",
+      "date": "2026-12-20",
+      "default_scores": {},
+      "chain_scores": {
+        "eth": {}
+      },
+      "report_file": "reports/re.md",
+      "last_verified": "2026-12-20",
+      "verification_scope": "Ethereum reUSD senior and reUSDe mezzanine holders. Shared reinsurance program data kept separate. No combined family grade.",
+      "score_status": "provisional",
+      "profile_project": "re",
+      "profile_component": "reusd",
+      "profile_source": "DeFiAnalyst/data/projects/re.yaml",
+      "deployment_review_status": "partial",
+      "assessment_version": "re-eth-20261220-v2",
+      "selected_evidence_version": "re-cap-rescan-2026-12-20-v1",
+      "score_assessed": "2026-12-20",
+      "assessed_chains": [
+        "eth"
+      ],
+      "report_role": "protocol",
+      "related_assets": [
+        "reusd-re",
+        "reusde-re"
       ]
     },
     {
@@ -3300,7 +3418,8 @@
       },
       "report_file": "reports/yield-basis.md",
       "tvl_gross": 400000000,
-      "last_verified": "2026-06-01"
+      "last_verified": "2026-06-01",
+      "last_revised": "2026-12-20"
     },
     {
       "protocol": "Yuzu Money",
@@ -3423,6 +3542,11 @@
     "bloom": "grove",
     "box vaults": "steakhouse-financial",
     "boyco": "royco",
+    "cap": "cap",
+    "cap cusd": "cap",
+    "cap money": "cap",
+    "cap protocol": "cap",
+    "cap stcusd": "cap",
     "clo": "yei-finance",
     "clovis": "yei-finance",
     "convex": "convex",
@@ -3592,6 +3716,9 @@
     "neverland-isolated-pendle-shmon": "neverland-isolated-pendle-shmon",
     "neverland-isolated-yuzu": "neverland-isolated-yuzu",
     "neverland-money": "neverland-money",
+    "ondo": "ondo-finance",
+    "ondo finance": "ondo-finance",
+    "ondo-finance": "ondo-finance",
     "parrate": "supernova",
     "pebble": "current-finance",
     "pendle": "pendle-v2",
@@ -3607,6 +3734,10 @@
     "prodigy.fi": "prodigy-fi",
     "prodigyfi": "prodigy-fi",
     "rbt": "blackhaven",
+    "re": "re",
+    "re protocol": "re",
+    "re protocol reusd": "re",
+    "re protocol reusde": "re",
     "redacted": "dinero",
     "redacted cartel": "dinero",
     "reserve backed token": "blackhaven",
