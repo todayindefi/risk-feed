@@ -1270,41 +1270,26 @@
       ],
       "category": "stablecoin-cdp",
       "assessment_type": "full",
-      "date": "2026-10-26",
+      "date": "2026-05-14",
       "default_scores": {
         "contract_score": 5.5,
-        "economic_score": 4.5,
-        "project_score": 5.5,
-        "overall_score": 5.0
+        "economic_score": 6.0,
+        "project_score": 6.0,
+        "overall_score": 5.5
       },
       "chain_scores": {
         "eth": {
           "contract_score": 5.5,
-          "economic_score": 4.5,
-          "project_score": 5.5,
-          "overall_score": 5.0
+          "economic_score": 6.0,
+          "project_score": 6.0,
+          "overall_score": 5.5
         }
       },
       "report_file": "reports/fx-protocol.md",
-      "tvl_gross": 122516293,
-      "last_verified": "2026-12-20",
-      "verification_scope": "December 20 Ethereum v2 fxUSD and fxSAVE six-axis holder review. November 27 authorities. Event window ends December 15. October 26 TVL and legacy fields retained.",
-      "score_status": "provisional",
-      "profile_project": "fx-protocol",
-      "profile_source": "DeFiAnalyst/data/projects/fx-protocol.yaml",
-      "deployment_review_status": "partial",
-      "assessment_version": "fx-eth-20261220-v1",
-      "selected_evidence_version": "fx-rescan-2026-12-20-v1",
-      "score_assessed": "2026-12-20",
-      "assessed_chains": [
-        "eth"
-      ],
-      "report_role": "protocol",
-      "related_assets": [
-        "fxusd",
-        "fxsp",
-        "fxsave"
-      ]
+      "tvl_gross": 89300000,
+      "tvl_net": 89300000,
+      "last_verified": "2026-11-02",
+      "verification_scope": "2026-11-02 targeted holdings-refresh documentary/news review only: Interface legal disclaimer versus measured technical authority.. Historical chain reads, balances, controls, liquidity and unchanged scores were not fully reverified; individual evidence dates remain binding."
     },
     {
       "protocol": "Gearbox",
@@ -2424,40 +2409,6 @@
       "last_verified": "2026-07-05"
     },
     {
-      "protocol": "Ondo Finance",
-      "slug": "ondo-finance",
-      "chains": [
-        "eth"
-      ],
-      "category": "tokenized-securities",
-      "assessment_type": "scoped",
-      "date": "2026-12-20",
-      "default_scores": {},
-      "chain_scores": {
-        "eth": {}
-      },
-      "report_file": "reports/ondo-finance.md",
-      "last_verified": "2026-12-20",
-      "verification_scope": "Shared platform controls as experienced by an Ethereum USDY holder without verified direct access. Product map only for other instruments.",
-      "score_status": "provisional",
-      "profile_project": "ondo-finance",
-      "profile_component": "usdy",
-      "profile_source": "DeFiAnalyst/data/projects/ondo-finance.yaml",
-      "deployment_review_status": "partial",
-      "assessment_version": "ondo-eth-20261220-v1",
-      "selected_evidence_version": "usdy-20261220-v1",
-      "score_assessed": "2026-12-20",
-      "assessed_chains": [
-        "eth"
-      ],
-      "report_role": "protocol",
-      "related_assets": [
-        "usdy",
-        "rusdy",
-        "strcon"
-      ]
-    },
-    {
       "protocol": "Pendle V2",
       "slug": "pendle-v2",
       "chains": [
@@ -2518,48 +2469,47 @@
       "profile_source": "DeFiAnalyst/data/projects/pendle.yaml"
     },
     {
-      "protocol": "Prodigy.Fi",
+      "protocol": "Prodigy.fi",
       "slug": "prodigy-fi",
       "chains": [
-        "ethereum",
         "base",
-        "hyperevm"
+        "berachain",
+        "ethereum"
       ],
       "category": "structured-products",
       "assessment_type": "full",
       "date": "2026-03-18",
       "default_scores": {
         "contract_score": 3.5,
-        "economic_score": 4.0,
+        "economic_score": 7.0,
         "project_score": 3.5,
-        "overall_score": 3.5
+        "overall_score": 4.5
       },
       "chain_scores": {
-        "ethereum": {
-          "contract_score": 3.5,
-          "economic_score": 4.0,
-          "project_score": 3.5,
-          "overall_score": 3.5
-        },
         "base": {
           "contract_score": 3.5,
-          "economic_score": 4.0,
+          "economic_score": 7.0,
           "project_score": 3.5,
-          "overall_score": 3.5
+          "overall_score": 4.5
+        },
+        "berachain": {
+          "contract_score": 3.5,
+          "economic_score": 7.0,
+          "project_score": 3.5,
+          "overall_score": 4.5
+        },
+        "ethereum": {
+          "contract_score": 3.5,
+          "economic_score": 7.0,
+          "project_score": 3.5,
+          "overall_score": 4.5
         }
       },
       "report_file": "reports/prodigy-fi.md",
-      "last_verified": "2026-04-03",
-      "last_revised": "2026-11-30",
-      "verification_scope": "November 30 targeted Ethereum and Base offer and shared USDC balance refresh. November 25 controls retain their clocks. Funded settlement and complete authority remain open.",
-      "score_status": "provisional_bounded_evidence",
-      "profile_project": "prodigy-fi",
-      "profile_component": "prodigy-v2-system",
-      "assessment_version": "prodigy-v2-protocol-2026-11-30-v3",
-      "assessed_chains": [
-        "ethereum",
-        "base"
-      ]
+      "tvl_gross": null,
+      "tvl_net": null,
+      "tvl_borrowed": null,
+      "last_verified": "2026-04-03"
     },
     {
       "protocol": "Re Protocol",
@@ -3716,9 +3666,6 @@
     "neverland-isolated-pendle-shmon": "neverland-isolated-pendle-shmon",
     "neverland-isolated-yuzu": "neverland-isolated-yuzu",
     "neverland-money": "neverland-money",
-    "ondo": "ondo-finance",
-    "ondo finance": "ondo-finance",
-    "ondo-finance": "ondo-finance",
     "parrate": "supernova",
     "pebble": "current-finance",
     "pendle": "pendle-v2",

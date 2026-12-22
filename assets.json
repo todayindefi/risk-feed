@@ -1684,7 +1684,7 @@
         }
       },
       "report_file": "assets/ethplus.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-11-25",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "evidence_version": "ethplus-beefy-bm-bounded-2026-11-16-v2",
@@ -1826,21 +1826,21 @@
         }
       },
       "report_file": "assets/eusd.md",
-      "last_revised": "2026-12-20",
+      "last_revised": "2026-11-13",
       "score_assessed": "2026-11-13",
       "score_status": "provisional",
       "score_scope": "Ethereum Reserve Electronic Dollar only; six-axis bounded evidence review",
       "axis_verification_status": {
         "stability": "Single-provider indicative quotes; sparse newly retained history",
         "backing": "Pinned receipt accounting/required basket; independently recoverable value unavailable",
-        "liquidity": "December four indicative DEX quotes and conditional redemption; no execution simulation",
+        "liquidity": "Seven indicative DEX quotes and conditional redemption; no execution simulation",
         "dependencies": "Five receipt bindings, native market lookthrough with stored residuals; no borrower census",
         "contract_admin": "Exact bounded source/runtime and selected roles; full role/upstream/audit scope incomplete",
         "issuer": "Reviewed DA component and bounded governance lifecycle; legal guarantee/assurance unresolved"
       },
-      "evidence_version": "sha256:baab715b58085e35927da8aa1512f4ebd90b3a7eadcc452195a9d293e7d1d4a7",
-      "assessment_version": "eusd-targeted-2026-12-20-v1",
-      "evidence_source": "data/reviews/eusd-2026-12-20/selection.json",
+      "evidence_version": "sha256:9b3f88363c2dafa13e5aeb85408e4c52c067bf8f1a398e1c68b3a9d65feceeb9",
+      "assessment_version": "eusd-six-axis-2026-11-13-v1",
+      "evidence_source": "BM canonical shared-asset-evidence/1 frozen scheduled-run selection",
       "last_verified": "2026-11-13",
       "peg_mechanism": "basket",
       "issuer": "Reserve Protocol",
@@ -2593,7 +2593,7 @@
         }
       },
       "report_file": "assets/fxsave.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-11-24",
       "score_assessed": "2026-11-24",
       "score_status": "assessed",
       "score_scope": "Exact Ethereum six-axis assessment; separately clocked native accounting, exit quotes, controls and documentary sources.",
@@ -2750,7 +2750,7 @@
         "backing_score": 6.0,
         "underlying_score": 6.0,
         "liquidity_score": 6.0,
-        "structural_score": 6.0,
+        "structural_score": 4.0,
         "issuer_score": 6.5,
         "overall_score": 5.5
       },
@@ -2760,7 +2760,7 @@
           "backing_score": 6.0,
           "underlying_score": 6.0,
           "liquidity_score": 6.0,
-          "structural_score": 6.0,
+          "structural_score": 4.0,
           "issuer_score": 6.5,
           "overall_score": 5.5
         },
@@ -2769,7 +2769,7 @@
           "backing_score": 6.0,
           "underlying_score": 6.0,
           "liquidity_score": 6.0,
-          "structural_score": 6.0,
+          "structural_score": null,
           "issuer_score": 6.5,
           "overall_score": 5.5
         },
@@ -2778,7 +2778,7 @@
           "backing_score": 6.0,
           "underlying_score": 6.0,
           "liquidity_score": 6.0,
-          "structural_score": 6.0,
+          "structural_score": null,
           "issuer_score": 6.5,
           "overall_score": 5.5
         },
@@ -3563,7 +3563,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/mstr.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-12-08",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -5858,7 +5858,7 @@
         }
       },
       "report_file": "assets/srusdat.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-12-08",
       "score_status": "historical",
       "score_scope": "Existing Ethereum grade retained without full reassessment; Monad143 srUSDat linkage reviewed but unscored",
       "unassessed_chains": [
@@ -5879,41 +5879,6 @@
         "usdat"
       ],
       "yield_bearing": true
-    },
-    {
-      "asset": "sSwanUSD",
-      "slug": "sswanusd",
-      "chains": [
-        "ethereum"
-      ],
-      "category": "stablecoin",
-      "assessment_type": "full",
-      "date": "2026-11-30",
-      "default_scores": {
-        "peg_mechanism_score": 5.0,
-        "backing_score": 5.5,
-        "underlying_score": 4.5,
-        "liquidity_score": 3.5,
-        "structural_score": 5.0,
-        "issuer_score": 4.5,
-        "overall_score": 4.5
-      },
-      "chain_scores": {
-        "ethereum": {
-          "peg_mechanism_score": 5.0,
-          "backing_score": 5.5,
-          "underlying_score": 4.5,
-          "liquidity_score": 3.5,
-          "structural_score": 5.0,
-          "issuer_score": 4.5,
-          "overall_score": 4.5
-        }
-      },
-      "report_file": "assets/sswanusd.md",
-      "last_verified": "2026-11-30",
-      "underlying_assets": [
-        "swanUSD"
-      ]
     },
     {
       "asset": "Stake DAO frxUSD v2",
@@ -5984,12 +5949,6 @@
         }
       },
       "report_file": "assets/stcusd.md",
-      "last_revised": "2026-12-16",
-      "score_status": "provisional",
-      "unassessed_chains": [
-        "megaeth"
-      ],
-      "assessment_status": "in_progress",
       "last_verified": "2026-08-24",
       "underlying_assets": [
         "cUSD"
@@ -6112,7 +6071,7 @@
       },
       "chain_scores": {},
       "report_file": "assets/strc.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-12-08",
       "score_status": "assessed",
       "score_scope": "Targeted November 16 filing/funding and declared STRC distributions; nonfiling judgments retain their stated source scope",
       "evidence_version": "strategy-nov16-bm-selected-v2",
@@ -6139,70 +6098,6 @@
       "issuer": "Strategy Inc.",
       "underlying_assets": [
         "mstr"
-      ],
-      "yield_bearing": true
-    },
-    {
-      "asset": "STRCon",
-      "slug": "strcon",
-      "chains": [
-        "ethereum",
-        "bnb",
-        "solana"
-      ],
-      "category": "tokenized-preferred",
-      "assessment_type": "light",
-      "date": "2026-12-16",
-      "default_scores": {
-        "volatility_score": 4.5,
-        "backing_score": 3.0,
-        "underlying_score": 3.0,
-        "liquidity_score": 3.0,
-        "structural_score": 3.5,
-        "issuer_score": 5.0,
-        "overall_score": 3.0
-      },
-      "chain_scores": {
-        "ethereum": {
-          "volatility_score": 4.5,
-          "backing_score": 3.0,
-          "underlying_score": 3.0,
-          "liquidity_score": 3.0,
-          "structural_score": 3.5,
-          "issuer_score": 5.0,
-          "overall_score": 3.0
-        },
-        "bnb": {
-          "volatility_score": null,
-          "backing_score": null,
-          "underlying_score": null,
-          "liquidity_score": null,
-          "structural_score": null,
-          "issuer_score": null,
-          "overall_score": null
-        },
-        "solana": {
-          "volatility_score": null,
-          "backing_score": null,
-          "underlying_score": null,
-          "liquidity_score": null,
-          "structural_score": null,
-          "issuer_score": null,
-          "overall_score": null
-        }
-      },
-      "report_file": "assets/strcon.md",
-      "last_revised": "2026-12-16",
-      "score_assessed": "2026-12-16",
-      "score_status": "provisional",
-      "score_scope": "Six-axis Ethereum initial judgment on dated selected evidence; no new financial or comprehensive control verification",
-      "evidence_version": "strcon-selected-2026-12-16-v1",
-      "evidence_manifest_sha256": "27960613306052b94be400d4deb4442e65b4c122163a7091215c6113cb69e601",
-      "assessment_version": "strcon-ethereum-six-axis-2026-12-16-v1",
-      "last_verified": "2026-12-16",
-      "issuer": "Ondo Global Markets (BVI) Limited",
-      "underlying_assets": [
-        "strc"
       ],
       "yield_bearing": true
     },
@@ -6679,7 +6574,7 @@
         }
       },
       "report_file": "assets/susde.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-12-21",
       "score_assessed": "2026-11-17",
       "score_status": "assessed",
       "score_scope": "Default six-axis grade covers exact Ethereum token. Named assessed deployments retain independent versions; other declared representations are ungraded pending exact deployment review.",
@@ -7288,7 +7183,7 @@
         }
       },
       "report_file": "assets/syrupusdc.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-12-21",
       "score_assessed": "2026-11-16",
       "score_status": "assessed",
       "score_scope": "Default scores cover Ethereum; named deployment grades and dates are in chain_overrides and chain_assessments. Unlisted remote grades remain null.",
@@ -8679,7 +8574,7 @@
         }
       },
       "report_file": "assets/usde.md",
-      "last_revised": "2026-12-16",
+      "last_revised": "2026-11-23",
       "score_assessed": "2026-11-17",
       "score_status": "assessed",
       "score_scope": "Default six-axis grade covers exact Ethereum token. Named assessed deployments retain independent versions; other declared representations are ungraded pending exact deployment review.",
@@ -10346,54 +10241,52 @@
       "asset": "wstETH",
       "slug": "wsteth",
       "chains": [
-        "eth",
+        "ethereum",
         "base",
         "monad",
         "optimism"
       ],
       "category": "wrapped-token",
-      "assessment_type": "light",
+      "assessment_type": "full",
       "date": "2026-05-26",
       "default_scores": {
-        "volatility_score": 9.0,
-        "backing_score": 9.0,
+        "volatility_score": 8.5,
+        "backing_score": 8.5,
         "underlying_score": 6.0,
-        "liquidity_score": 9.0,
-        "structural_score": 8.0,
-        "redemption_score": 8.5,
+        "liquidity_score": 8.0,
+        "structural_score": 7.5,
         "issuer_score": 7.0,
-        "overall_score": 8.0
+        "overall_score": 7.5
       },
       "chain_scores": {
         "ethereum": {
-          "volatility_score": 9.0,
-          "backing_score": 9.0,
+          "volatility_score": 8.5,
+          "backing_score": 8.5,
           "underlying_score": 6.0,
-          "liquidity_score": 9.0,
-          "structural_score": 8.0,
-          "redemption_score": 8.5,
-          "issuer_score": 7.0,
-          "overall_score": 8.0
-        },
-        "base": {
-          "volatility_score": 9.0,
-          "backing_score": 9.0,
-          "underlying_score": 6.0,
-          "liquidity_score": 7.5,
-          "structural_score": 7.0,
-          "redemption_score": 7.5,
+          "liquidity_score": 8.0,
+          "structural_score": 7.5,
           "issuer_score": 7.0,
           "overall_score": 7.5
         },
+        "base": {
+          "volatility_score": 8.0,
+          "backing_score": 7.5,
+          "underlying_score": 5.5,
+          "liquidity_score": 6.0,
+          "structural_score": 6.0,
+          "issuer_score": 7.0,
+          "overall_score": 6.5,
+          "redemption_score": null
+        },
         "monad": {
-          "volatility_score": 9.0,
+          "volatility_score": 6.0,
           "backing_score": 6.5,
-          "underlying_score": 4.0,
-          "liquidity_score": 2.0,
-          "structural_score": 6.5,
-          "redemption_score": 8.5,
+          "underlying_score": 4.5,
+          "liquidity_score": 2.5,
+          "structural_score": 4.5,
           "issuer_score": 6.0,
-          "overall_score": 6.0
+          "overall_score": 5.0,
+          "redemption_score": null
         },
         "optimism": {
           "volatility_score": 8.0,
@@ -10401,13 +10294,21 @@
           "underlying_score": 5.5,
           "liquidity_score": 5.5,
           "structural_score": 6.0,
-          "redemption_score": null,
           "issuer_score": 7.0,
-          "overall_score": 6.5
+          "overall_score": 6.5,
+          "redemption_score": null
         }
       },
       "report_file": "assets/wsteth.md",
-      "last_verified": "2026-10-09",
+      "last_revised": "2026-12-21",
+      "score_assessed": "2026-11-17",
+      "score_status": "assessed",
+      "score_scope": "Default six-axis grade covers exact Ethereum token. Named assessed deployments retain independent versions; other declared representations are ungraded pending exact deployment review.",
+      "unassessed_chains": [],
+      "evidence_version": "BM:bm-phase1-staking-selected-six-axis-v1;DA:staking-operating-delta-v2;TokenAnalyst:staking-token-rights-v1;Security:staking-assets-security-v1",
+      "evidence_manifest_sha256": "d84ac811f77b2c924e3879d6bcaf0c2bd97a23d9064063d42a8f0c0237fd0baf",
+      "assessment_version": "wsteth-six-axis-2026-11-17-v1",
+      "last_verified": "2026-11-17",
       "denomination": "ETH",
       "chain_assessments": {
         "optimism": {
@@ -10417,33 +10318,35 @@
           "evidence_version": "BM:bm-seven-remote-financial-v2;DA:batch-3-v1;Security:remote-deployments-security-2026-11-17-v2",
           "evidence_manifest_sha256": "b155d36c84cf81916034039cd614f77edee3f538ba57ece516443992ab5067d7",
           "score_scope": "Exact Optimism wstETH six-axis overlay; ETH reference, separate source/quote/control clocks; other-chain grades not renewed."
+        },
+        "monad": {
+          "score_status": "assessed",
+          "score_assessed": "2026-11-17",
+          "assessment_version": "wsteth-monad-six-axis-2026-11-17-v1",
+          "evidence_version": "BM:bm-phase1-staking-selected-six-axis-v1;DA:staking-operating-delta-v2;TokenAnalyst:staking-token-rights-v1;Security:staking-assets-security-v1",
+          "evidence_manifest_sha256": "d84ac811f77b2c924e3879d6bcaf0c2bd97a23d9064063d42a8f0c0237fd0baf",
+          "score_scope": "Exact Monad token and selected reciprocal Ethereum lane; local execution-quality and global escrow/authority limits retained. No native-grade or cash inheritance."
+        },
+        "base": {
+          "score_status": "assessed",
+          "score_assessed": "2026-11-18",
+          "assessment_version": "wsteth-base-six-axis-2026-11-18-v2",
+          "evidence_version": "bm-base-wsteth-selected-six-axis-v1;TokenAnalyst:lending-holder-rights-v1",
+          "evidence_manifest_sha256": "ef6029fe19e3384a18e1c264a261cbf50f84523bdbc16e430bd96dcbaed7dc43",
+          "score_scope": "Exact Base token 0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452; independent six-axis assessment; source clocks and bounded bridge/legal/settlement gaps retained.",
+          "chain_id": "eip155:8453",
+          "identifiers": [
+            "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452"
+          ],
+          "supplemental_holder_rights_manifest_sha256": "26b63d7705b00fefd0e90a73ac4dd91c855c6d7ffa6c09ba974f107641b4f889"
         }
       },
+      "issuer": "Lido protocol/DAO; universal corporate repayment guarantor not established",
       "underlying_assets": [
         "stETH",
         "ETH"
       ],
-      "yield_bearing": true,
-      "unlevered_alternatives": [
-        {
-          "comparator": "pt",
-          "instrument": "PT-stETH-30DEC2027",
-          "market_address": "0x34280882267ffa6383b363e278b027be083bbe3b",
-          "pt_address": "0xb253eff1104802b97ac7e3ac9fdd73aece295a2c",
-          "reachable": true,
-          "capacity_usd": 100000,
-          "note": "2.04% implied, $3.51M market liquidity, 504d to maturity (Pendle API, 2026-08-13). When quoting a PT comparator, take the deepest market with \u226560d to maturity and \u2265$1.5M liquidity \u2014 not the nearest by symbol match; short-dated implied APY annualizes mark error by 365/t and is not a measurement. On-chain PT symbol says stETH; the underlier is wstETH.",
-          "review_if": "market liquidity < $1.5M, or within 90d of maturity"
-        },
-        {
-          "comparator": "spot",
-          "instrument": "wstETH",
-          "reachable": true,
-          "capacity_usd": 2000000,
-          "note": "Deepest LST wrapper in DeFi; CEX-listed, multi-chain, and unwrappable to stETH on-chain with no gate. Effectively unconstrained at this book's size.",
-          "review_if": "stETH/ETH secondary discount > 50bp sustained, or Lido withdrawal queue > 14d"
-        }
-      ]
+      "yield_bearing": true
     },
     {
       "asset": "wYLDS",
@@ -11093,7 +10996,6 @@
     "onchain yield coin": "onyc",
     "ondo qqq": "qqqon",
     "ondo spy": "spyon",
-    "ondo strcon": "strcon",
     "ondo tsla": "tslaon",
     "ondo us dollar yield": "usdy",
     "ondo usd yield": "usdy",
@@ -11203,7 +11105,6 @@
     "spyon": "spyon",
     "srusd": "srusd",
     "srusdat": "srusdat",
-    "sswanusd": "sswanusd",
     "stader ethx": "ethx",
     "stader labs ethx": "ethx",
     "stake dao frxusd v2": "stakedao-frxusd-v2",
@@ -11216,7 +11117,6 @@
     "staked frxusd": "sfrxusd",
     "staked iusd": "siusd",
     "staked sherpa usd": "shusd",
-    "staked swanusd": "sswanusd",
     "staked thusd": "thusd",
     "staked usd.ai": "susdai",
     "staked usdai": "susdai",
@@ -11249,7 +11149,6 @@
     "strategy variable rate preferred": "strc",
     "strc": "strc",
     "strc.x": "strcx",
-    "strcon": "strcon",
     "strcx": "strcx",
     "stretch": "strc",
     "stusds": "stusds",

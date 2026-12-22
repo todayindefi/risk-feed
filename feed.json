@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T01:45:03Z",
-  "content_changed_at": "2026-12-21T01:45:03Z",
+  "generated_at": "2026-12-22T01:45:02Z",
+  "content_changed_at": "2026-12-22T01:45:02Z",
   "score_scale": "0-10, higher = lower risk",
   "endpoints": {
     "assets": "https://todayindefi.github.io/risk-feed/assets.json",
     "protocols": "https://todayindefi.github.io/risk-feed/protocols.json"
   },
   "assets": {
-    "count": 179,
+    "count": 177,
     "record_shape": "array under key 'assets'; alias_map resolves names/tickers \u2192 slug",
     "score_fields": {
       "peg_mechanism_score": "Axis 1 (six-axis frame) - peg mechanism soundness. Legacy reports carry volatility_score instead.",
@@ -23,7 +23,7 @@
     }
   },
   "protocols": {
-    "count": 80,
+    "count": 79,
     "record_shape": "array under key 'protocols'; alias_map resolves names \u2192 slug",
     "score_fields": {
       "contract_score": "Smart-contract security",
@@ -42,5 +42,5 @@
     "generated_at advances on every publish, including no-op heartbeats; use it to tell a live feed from a stopped one.",
     "content_changed_at moves only when assets.json or protocols.json actually differ; use it to tell whether the DATA is new."
   ],
-  "source_commit": "e7574637a42abf139697c6f61c22471517dc518f"
+  "source_commit": "6aeda7217b49b5ab8f237ef0db88807f3db876f9"
 }
