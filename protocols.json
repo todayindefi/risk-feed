@@ -2248,8 +2248,14 @@
       },
       "report_file": "reports/nado.md",
       "last_verified": "2026-11-30",
-      "verification_scope": "Ink exchange, bounded November 30 authority and documentary evidence. Current wallet settlement and full loss reconciliation unverified.",
-      "score_status": "assessed_with_limits"
+      "last_revised": "2026-12-23",
+      "verification_scope": "Ink exchange only. Historical three-axis fields date to November 30. December 23 six-axis score covers a USDT0 margin depositor using perpetuals, excluding NLP.",
+      "score_status": "assessed",
+      "profile_project": "nado",
+      "profile_source": "DeFiAnalyst/data/projects/nado.yaml",
+      "assessment_version": "nado-ink-2026-12-23-v2",
+      "selected_evidence_version": "nado-gap-dec23-v1",
+      "score_assessed": "2026-12-23"
     },
     {
       "protocol": "Nest Exchange",

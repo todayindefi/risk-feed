@@ -2890,6 +2890,49 @@
       "yield_bearing": true
     },
     {
+      "asset": "Hastra AUTO",
+      "slug": "hastra-auto",
+      "chains": [
+        "ethereum"
+      ],
+      "category": "vault-share",
+      "assessment_type": "light",
+      "date": "2026-11-11",
+      "default_scores": {
+        "volatility_score": 5.5,
+        "backing_score": 3.5,
+        "underlying_score": 3.5,
+        "liquidity_score": 2.5,
+        "structural_score": 3,
+        "issuer_score": 4.5,
+        "overall_score": 3.5
+      },
+      "chain_scores": {
+        "ethereum": {
+          "volatility_score": 5.5,
+          "backing_score": 3.5,
+          "underlying_score": 3.5,
+          "liquidity_score": 2.5,
+          "structural_score": 3,
+          "issuer_score": 4.5,
+          "overall_score": 3.5
+        }
+      },
+      "report_file": "assets/hastra-auto.md",
+      "last_revised": "2026-12-25",
+      "score_assessed": "2026-12-25",
+      "score_status": "provisional",
+      "score_scope": "Ethereum AUTO only. Credit protection, authority and settlement remain provisional.",
+      "axis_verification_status": "Canonical terms and pinned financial accounting checked; Finite source/runtime and sampled current controls checked; root-role completeness, credit recovery and cash settlement incomplete",
+      "evidence_version": "sha256:84b876b1c8e9d0c6a21bdc809388d0d524c784650df0562220a3ee74e08e0223",
+      "assessment_version": "hastra-auto-2026-12-25-v1",
+      "underlying_assets": [
+        "wYLDS",
+        "consumer auto-loan warehouse credit"
+      ],
+      "yield_bearing": true
+    },
+    {
       "asset": "Hastra PRIME",
       "slug": "hastra-prime",
       "chains": [
@@ -2903,10 +2946,10 @@
         "volatility_score": 6.0,
         "backing_score": 4.5,
         "underlying_score": 5.5,
-        "liquidity_score": 7.0,
+        "liquidity_score": 6.0,
         "structural_score": 5.0,
         "redemption_score": 6.0,
-        "issuer_score": 6.5,
+        "issuer_score": 5.5,
         "overall_score": 4.5
       },
       "chain_scores": {
@@ -2914,32 +2957,35 @@
           "volatility_score": 6.0,
           "backing_score": 4.5,
           "underlying_score": 5.5,
-          "liquidity_score": 7.0,
+          "liquidity_score": 6.0,
           "structural_score": 5.0,
           "redemption_score": 6.0,
-          "issuer_score": 6.5,
+          "issuer_score": 5.5,
           "overall_score": 4.5
         },
         "ethereum": {
           "volatility_score": 6.0,
           "backing_score": 4.5,
           "underlying_score": 5.5,
-          "liquidity_score": 7.0,
+          "liquidity_score": 6.0,
           "structural_score": 5.0,
           "redemption_score": 6.0,
-          "issuer_score": 6.5,
+          "issuer_score": 5.5,
           "overall_score": 4.5
         }
       },
       "report_file": "assets/hastra-prime.md",
+      "last_revised": "2026-12-25",
+      "score_assessed": "2026-12-25",
+      "score_status": "provisional",
+      "assessment_version": "hastra-prime-2026-12-25-v1",
       "last_verified": "2026-08-26",
       "issuer": "Hastra protocol; Signum contractual operator, FCC underlying issuer",
       "underlying_assets": [
         "wYLDS",
         "YLDS"
       ],
-      "yield_bearing": true,
-      "market_cap_approx": 585983795
+      "yield_bearing": true
     },
     {
       "asset": "HYPE",
@@ -10748,6 +10794,8 @@
     "ausd oft": "ausdct0",
     "ausd0": "ausd",
     "ausdct0": "ausdct0",
+    "auto ethereum hastra": "hastra-auto",
+    "auto hastra": "hastra-auto",
     "auto pirex eth": "apxeth",
     "autocompounding pirex ether": "apxeth",
     "autopxeth": "apxeth",
@@ -10908,8 +10956,10 @@
     "gtusdt0": "gauntlet-usdt0-hyperevm",
     "gusdc": "gusdc",
     "hashnote us yield coin": "usyc",
+    "hastra auto": "hastra-auto",
     "hastra prime": "hastra-prime",
     "hastra wrapped ylds": "wylds",
+    "hastra-auto": "hastra-auto",
     "hastra-prime": "hastra-prime",
     "huma pst": "pst",
     "hype": "hype",
